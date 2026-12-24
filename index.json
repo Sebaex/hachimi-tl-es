@@ -104,6 +104,11 @@
       "size": 1806
     },
     {
+      "path": "assets/lyrics/m1033_lyrics.json",
+      "hash": "9057bc3ce34734a580f03c7a1f9bb7cd8450b1e0f72f2b1146909f6efe5af99b",
+      "size": 1182
+    },
+    {
       "path": "assets/lyrics/m1034_lyrics.json",
       "hash": "fee6ae50d229669e8e44b8aa00bbecec28a10204959d5176c459413679d71b11",
       "size": 1992
@@ -147,6 +152,26 @@
       "path": "assets/lyrics/m1054_lyrics.json",
       "hash": "88c9620e042e3d5d2638e5a3c313bd907e74db6487efb4af81ac04c81ae37c99",
       "size": 1157
+    },
+    {
+      "path": "assets/lyrics/m1058_lyrics.json",
+      "hash": "48fea04e621317c994d136392573b93459d6e78229d18400b43fea456bf28490",
+      "size": 700
+    },
+    {
+      "path": "assets/lyrics/m1059_lyrics.json",
+      "hash": "bab576e2388be205f4b9e0d381caa35c8f40295570b0e6cc987d3b6b6f3b195b",
+      "size": 1577
+    },
+    {
+      "path": "assets/lyrics/m1060_lyrics.json",
+      "hash": "bd04a848d2dca16fee4b6c62408d8fd04d9baa0c519bb2afd76d3afc9aa50840",
+      "size": 1526
+    },
+    {
+      "path": "assets/lyrics/m9051_lyrics.json",
+      "hash": "3c0abfb939aba62a93164f9da4f20e3f4317afd44f9c5766716402e5aabce55a",
+      "size": 547
     },
     {
       "path": "assets/race/storyrace/text/storyrace_020000001.json",
@@ -195,8 +220,8 @@
     },
     {
       "path": "assets/race/storyrace/text/storyrace_020003132.json",
-      "hash": "303de3673ba4dcbbb6cb8924e9728319cfca236e7b7adce67f071a33721f7a60",
-      "size": 2114
+      "hash": "0693b0ec86293869735a9ec48d6f31ffc92c1571d595dcb0ea6d3128fb0c7a5e",
+      "size": 2104
     },
     {
       "path": "assets/race/storyrace/text/storyrace_020004011.json",
@@ -415,8 +440,8 @@
     },
     {
       "path": "assets/story/data/02/0003/storytimeline_020003061.json",
-      "hash": "79386485700625d3916d5f996218163a59df57da451d462d12f57dc4d6947952",
-      "size": 6951
+      "hash": "0408df31f9dfb2dff88042f65f6e2c00d0e8acf9a25c046f44542220477906f4",
+      "size": 6941
     },
     {
       "path": "assets/story/data/02/0003/storytimeline_020003063.json",
@@ -654,19 +679,24 @@
       "size": 696
     },
     {
+      "path": "assets/story/data/08/0000/storytimeline_080000005.json",
+      "hash": "1801bb8e021bc67795a37a471988d237ede427c04def0fccba899946c3404790",
+      "size": 2359
+    },
+    {
       "path": "config.json",
       "hash": "e39a4e3a5c27c52c21e339cda72d7c1bdeb0c4ae66ce080254af5cadea410927",
       "size": 647
     },
     {
       "path": "localize_dict.json",
-      "hash": "94450047c73d13ee8e7b22f476bd3f2f295701803a852838528fb89fc5411342",
-      "size": 372018
+      "hash": "930de0301d1f7181128c75e6cc9204eeccc9ea57063f940c2cd25938e8157861",
+      "size": 374543
     },
     {
       "path": "text_data_dict.json",
-      "hash": "932fc89b1e270b62c38e957e2ad85828be5b550743a7265c86501224afc1deb2",
-      "size": 1323941
+      "hash": "eda3d274b3a82ffd2f4bea369b57d9af409d348c9b21f64b6fca3ae485fbba8b",
+      "size": 1537052
     }
   ]
 }
